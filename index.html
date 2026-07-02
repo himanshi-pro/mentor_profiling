@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MatchPoint by Polaris</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="loading-screen">
+  <h1 class="welcome-title">Welcome to MatchPoint <span class="brand-accent">by Polaris</span></h1>
+  <p class="welcome-sub">Getting the latest candidates ready for you.</p>
+  <div class="spinner"></div>
+  <p>FETCHING LIVE DATA…</p>
+</div>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-row">
+      <h1 class="brand-title">MatchPoint <span class="brand-accent">by Polaris</span></h1>
+    </div>
+  </div>
+</div>
+
+<div class="page">
+
+  <div class="section-heading" style="margin-top:8px;">
+    <h2>Candidates</h2>
+    <span class="sub" id="student-count-sub"></span>
+  </div>
+  <div class="toolbar">
+    <input id="search-input" class="search-input" type="text" placeholder="Search by name, university, or skill…">
+    <select id="sort-select" class="sort-select">
+      <option value="name">Sort: Name (A–Z)</option>
+      <option value="university">Sort: University</option>
+    </select>
+  </div>
+  <div class="candidate-grid" id="candidate-grid"></div>
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="dossier" id="dossier"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
